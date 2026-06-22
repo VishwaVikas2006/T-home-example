@@ -28,3 +28,8 @@ dist-ssr
 *.sln
 *.sw?
 Btv1-Frontend/
+node_modules/
+dist/
+build/
+.next/
+coverage/
